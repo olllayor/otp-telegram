@@ -1,0 +1,52 @@
+{
+	"name": "telegram-otp-auth",
+	"version": "1.0.0",
+	"description": "A secure Telegram bot authentication system with OTP verification. Users authenticate via Telegram bot and verify codes on a web interface.",
+	"main": "src/index.ts",
+	"type": "module",
+	"scripts": {
+		"start": "node --loader ts-node/esm src/index.ts",
+		"dev": "node --loader ts-node/esm --watch src/index.ts",
+		"build": "tsc",
+		"lint": "tsc --noEmit",
+		"test": "echo \"No tests specified yet\" && exit 0"
+	},
+	"keywords": [
+		"telegram",
+		"bot",
+		"authentication",
+		"otp",
+		"verification",
+		"security",
+		"typescript",
+		"express"
+	],
+	"author": "Your Name",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/olllayor/telegram-otp-auth.git"
+	},
+	"bugs": {
+		"url": "https://github.com/olllayor/telegram-otp-auth/issues"
+	},
+	"homepage": "https://github.com/olllayor/telegram-otp-auth#readme",
+	"devDependencies": {
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.3",
+		"@types/node": "^24.6.2",
+		"@types/uuid": "^11.0.0",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	},
+	"dependencies": {
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.3",
+		"express": "^5.1.0",
+		"grammy": "^1.38.2",
+		"uuid": "^13.0.0"
+	},
+	"engines": {
+		"node": ">=18.0.0"
+	}
+}
